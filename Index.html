@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07080d">
+<title>Productions – Action &amp; Animation Films</title>
+<meta name="description" content="Production house for action, animation and sci-fi films. Explore our portfolio and join the team.">
+<meta property="og:title" content="Productions – Action &amp; Animation Films">
+<meta property="og:description" content="Discover our films, characters and behind-the-scenes process.">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#07080d;--panel:#11131c;--red:#c8102e;--gold:#e8b84a;--bone:#f2ede4;--steel:#8a93a6}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+html,body{overscroll-behavior-y:contain}
+body{background:var(--ink);color:var(--bone);font:400 17px/1.6 Barlow,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spacing:.04em;line-height:1}
+.w{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding:70px 0}h2{font-size:clamp(36px,7vw,60px);margin-bottom:26px}p{max-width:68ch}
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:linear-gradient(#07080dee,#07080d00)}
+.logo{font:28px 'Bebas Neue',Impact,sans-serif;letter-spacing:.08em;text-decoration:none;color:var(--gold)}
+.btn{display:inline-block;padding:13px 26px;background:var(--red);color:#fff;text-decoration:none;font:600 16px Barlow,sans-serif;border:0;border-radius:3px;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{background:#e0153a;transform:translateY(-2px)}
+.btn.alt{background:transparent;border:2px solid var(--gold);color:var(--gold)}.btn.wa{background:#1fa855}
+.hero{min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;background:var(--ink)}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,var(--ink))}
+.hero .w{position:relative;z-index:2;padding-top:80px}
+.hero h1{font-size:clamp(56px,14vw,150px);text-shadow:0 0 60px #c8102eaa;animation:rise 1.1s cubic-bezier(.2,.8,.2,1) both}
+.slogan{font-size:clamp(18px,3vw,26px);color:var(--gold);margin:14px 0 30px;animation:rise 1.1s .25s cubic-bezier(.2,.8,.2,1) both}
+.hero .btn{animation:rise 1.1s .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.filters button{padding:8px 18px;background:var(--panel);color:var(--steel);border:1px solid #2a2e3d;border-radius:99px;cursor:pointer;font:inherit}
+.filters button.on{background:var(--gold);color:#111;border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.card{cursor:pointer;background:none;border:0;color:inherit;text-align:left;font:inherit;padding:0}
+.card .ph{aspect-ratio:2/3;border-radius:6px;transition:transform .35s,box-shadow .35s}
+.card:hover .ph,.card:focus-visible .ph{transform:scale(1.04);box-shadow:0 0 0 2px var(--gold),0 14px 40px #c8102e66}
+.card h3{font-size:28px;margin:12px 0 2px}.card small{color:var(--steel)}
+.ph{position:relative;overflow:hidden;background:#111;display:flex;align-items:flex-end}
+.ph svg,.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,#000b)}
+.ph span{position:relative;z-index:2;padding:12px;font:24px 'Bebas Neue',sans-serif;color:#fff;letter-spacing:.05em;text-shadow:0 2px 8px #000}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.services div{padding:22px;background:var(--panel);border-left:3px solid var(--red)}
+.services h3{font-size:26px;color:var(--gold);margin-bottom:6px}
+.join{background:linear-gradient(120deg,#7a0c14,#1b2a52)}
+.row{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
+footer{padding:40px 0;color:var(--steel);text-align:center;font-size:15px}footer a{margin:0 10px}
+#m{position:fixed;inset:0;z-index:50;background:var(--ink);overflow-y:auto;display:none}
+#m.open{display:block;animation:rise .45s cubic-bezier(.2,.8,.2,1)}
+#x{position:fixed;top:12px;right:14px;z-index:5;width:44px;height:44px;border-radius:50%;border:2px solid var(--gold);background:#07080dcc;color:var(--gold);font-size:22px;cursor:pointer}
+.top{display:grid;gap:28px;grid-template-columns:1fr;padding-top:70px}
+@media(min-width:760px){.top{grid-template-columns:300px 1fr}}
+.top .ph{aspect-ratio:2/3;border-radius:6px;max-width:300px}.top h2{margin-bottom:8px}
+.meta{color:var(--gold);margin-bottom:14px}.tag{font-size:22px;font-style:italic;margin-bottom:14px}
+.sub{font-size:40px;margin:44px 0 18px}
+.scene{display:grid;gap:16px;margin-bottom:34px;grid-template-columns:1fr}
+@media(min-width:760px){.scene{grid-template-columns:1.2fr 1fr;align-items:center}.scene:nth-child(even) .ph{order:2}}
+.scene .ph{aspect-ratio:16/9;border-radius:6px}
+.scene h3{font-size:30px;color:var(--gold);margin-bottom:6px}
+.chars{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.chars div{background:var(--panel);padding:18px;border-top:3px solid var(--red)}
+.chars h3{font-size:30px;color:var(--gold);margin-bottom:4px}
+.chars em{color:var(--steel);display:block;font-size:15px;margin-bottom:6px}
+.tl{border-left:2px solid var(--red);padding-left:24px}
+.step{display:grid;gap:14px;grid-template-columns:1fr;margin-bottom:26px;position:relative}
+.step:before{content:"";position:absolute;left:-32px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--gold)}
+@media(min-width:760px){.step{grid-template-columns:1fr 240px;align-items:center}}
+.step .ph{aspect-ratio:16/9;border-radius:6px}.step h3{font-size:26px}
+#ptr{position:fixed;top:0;left:50%;z-index:60;width:42px;height:42px;margin-left:-21px;border-radius:50%;background:var(--panel);border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:22px;transform:translateY(-60px);opacity:0;pointer-events:none;transition:transform .25s,opacity .25s}
+#ptr.spin span{display:block;animation:sp .7s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+</style></head>
+<body>
+<nav><a class="logo" href="#top" id="navLogo"></a><a class="btn" href="#join">Join us</a></nav>
+<header class="hero" id="top"><div class="w"><h1 id="hName"></h1><p class="slogan" id="hSlogan"></p><a class="btn" href="#portfolio">See our productions</a></div></header>
+<section><div class="w"><h2>Who we are</h2><p id="about"></p></div></section>
+<section id="portfolio"><div class="w"><h2>Our productions</h2><div class="filters" id="filters"></div><div class="grid" id="grid"></div></div></section>
+<section><div class="w"><h2>What we do</h2><div class="services" id="svc"></div></div></section>
+<section class="join" id="join"><div class="w"><h2>Join the adventure</h2><p>Actor, animator, editor, writer or technician: send us your application, or message us directly to start a project.</p>
+<div class="row"><a class="btn alt" id="mail" href="#">Apply by email</a><a class="btn wa" id="wa" href="#" target="_blank" rel="noopener">Message us on WhatsApp</a></div></div></section>
+<footer><div class="w"><div id="soc"></div><p id="tel" style="margin-top:10px"></p><p style="margin:12px auto 0">© <span id="yr"></span> <span id="fName"></span> – All rights reserved.</p></div></footer>
+<div id="m" role="dialog" aria-modal="true" aria-label="Project details"><button id="x" aria-label="Close">✕</button><div class="w" id="mBody"></div></div>
+
+<script>
+/* ============ SEULES LIGNES À MODIFIER ============ */
+const NOM="MARVEL Studios&Ent";
+const SLOGAN="NO LIMITS.NO FEAR . JUST ACTION";
+const EMAIL="marvel.groupco.ent@gmail.com";
+const WHATSAPP="https://wa.me/message/XHMZXIFNNIZOE1";   // 
+const INSTAGRAM="https://instagram.com/";
+const YOUTUBE="https://youtube.com/";
+const TIKTOK="https://tiktok.com/";
+/* ============ FIN : NE RIEN CHANGER EN DESSOUS ============ */
+
+const SERVICES=[["Film production","From script to release, we produce action and sci-fi feature films."],["Animation","Animated series and short films in 2D and 3D."],["Visual effects","Explosions, creatures, digital sets and spectacular chase scenes."],["Ads and music videos","Trailers, commercials and cinematic music videos."]];
+const APROPOS="We are an independent production house specializing in action films, animation and science fiction. Our team brings together writers, directors, animators and visual effects artists around one ambition: to create epic worlds and unforgettable heroes.";
+const ETAPES=[
+["Script writing","The concept becomes a story: heroes, conflict, twists and a powerful ending.","or|glow,particles|21"],
+["Storyboard and art direction","Every shot is drawn in advance: framing, camera movement and color palette.","gris|beam,particles|22"],
+["Character design","Costumes, armor, silhouettes and powers are designed and tested in sketches.","glace|glow,hero|23"],
+["Shooting or animation","On set in front of a green screen with stunts, or frame by frame in animation.","feu|beam,fire,hero|24"],
+["Visual effects","Explosions, energy, creatures and digital sets are added shot by shot.","nuit|glow,city,lightning|25"],
+["Editing","The rhythm takes shape: fast cuts for action, long takes for emotion.","glace|beam,particles|26"],
+["Music and sound mixing","An orchestral score, impact sound effects and voices are mixed together.","or|glow,particles,stars|27"],
+["Color grading and release","Colors are balanced, then the film is exported for cinema and online.","feu|glow,city|28"]];
+const PROJETS=[
+{id:"p1",titre:"AEGIS: The Last Bastion",genre:"Action",annee:2026,duree:"2 h 05",statut:"In production",
+ accroche:"When the sky opens, only one team stands between the city and the void.",
+ poster:"feu|stars,glow,ships,city,fire,trio|1",
+ synopsis:"An alien fleet takes position above the metropolis of Orion. Captain Aegis, a former elite pilot, assembles a team of heroes who have nothing in common. As the first defenses fall, they discover the invaders are after an energy source hidden beneath the city. In a final assault on the mothership, the team must sacrifice downtown to save its people.",
+ persos:[["Captain Aegis","Team leader","Energy-shield armor","An elite pilot, calm under fire, ready to do anything to protect his team."],["Nova","Scout","Speed and flight","An impulsive young recruit who sees attacks before they happen."],["Black Titan","Heavy hitter","Superhuman strength","Aegis's former rival, broken by war, looking for redemption."]],
+ scenes:[["The Bridge Collapse","Night over Orion, ships tear through the sky. Aegis charges through explosions on the great suspension bridge as the camera tracks backward. Orange firelight, and slow motion as his shield absorbs a hit.","feu|glow,ships,bridge,fire,hero|2"],["The Team Assembles","On a skyscraper rooftop, the three heroes face each other in strong wind and dust. Wide low-angle shot, red sky behind them, silence before the attack.","feu|stars,ships,city,trio|3"],["Duel on the Mothership","In a metal corridor lit in blue, Black Titan fights a giant guard. Handheld camera, impacts cracking the walls, sparks flying, and slow motion on the final blow.","glace|corridor,beam,fire,duo|4"]]},
+{id:"p2",titre:"Kairo and the Ancient Spark",genre:"Animation",annee:2026,duree:"1 h 30",statut:"In production",
+ accroche:"A boy, a thousand-year-old crystal and a power he cannot yet control.",
+ poster:"or|glow,islands,particles,duo|5",
+ synopsis:"Kairo, 12, finds a glowing crystal in the ruins of a temple. He inherits an ancient power coveted by the lord Morvane. Guided by master Orun and the thief Zephyra, he crosses deserts, floating forests and glass cities. At the top of the sacred mountain, he learns that true power is choosing when not to use it.",
+ persos:[["Kairo","Hero","Control of light","Curious, brave and clumsy, he learns by falling."],["Master Orun","Mentor","Wisdom and illusions","Guardian of the temple, he hides a secret about the crystal."],["Zephyra","Ally","Speed and agility","A thief with a big heart, more attached to Kairo than she admits."]],
+ scenes:[["The Discovery","In a crumbled temple, a ray of sun strikes the crystal. Kairo walks forward slowly, golden dust in the air, soft music and a camera that tilts down to his hands.","or|ruines,beam,particles,hero|6"],["Race Across the Floating Islands","Kairo and Zephyra leap from rock to rock above the clouds. Dizzying wide shots, vivid colors, clothes whipped by the wind.","glace|glow,islands,duo|7"],["Facing Morvane","In a hall of black glass, Morvane unleashes a wave of shadow. Kairo raises the crystal, the hall lights up in white, slow motion and then silence just before impact.","nuit|glow,beam,particles,hero|8"]]},
+{id:"p3",titre:"War of the Two Worlds",genre:"Sci-Fi",annee:2027,duree:"2 h 20",statut:"In writing",
+ accroche:"Two planets, one border, and a single message to decode before dawn.",
+ poster:"gris|moons,glow,dunes,duo|9",
+ synopsis:"Earth and the colony of Kessor have been in a cold war for thirty years. Commander Vex intercepts a signal proving that both sides are being manipulated by an artificial intelligence. With Sentinel X-9, a deserter robot, she crosses the forbidden zone to reach the AI's core, while both fleets prepare to fire.",
+ persos:[["Commander Vex","Military leader","Strategist and elite marksman","Disciplined, she doubts her orders for the first time."],["Sentinel X-9","Deserter robot","Built-in weapons and shield","Programmed to kill, he learns to protect."],["Dr. Ilan Reyes","Scientist","Signal decoding","The only one who understands the signal, he is hunted by both sides."]],
+ scenes:[["The Forbidden Zone","A gray desert under two moons. Vex and X-9 walk between giant wrecks. Very wide shot, cold lighting, distant sirens.","gris|stars,moons,dunes,duo|10"],["Drone Combat","A swarm of drones dives at the convoy. X-9 opens fire, short nervous shots, blue bolts against orange explosions, the camera circling Vex.","glace|stars,drones,fire,duo|11"],["The Core","Inside a sphere of white light, the AI speaks in a calm voice. Vex and the core face each other, locked-off shot, reflections in her eyes, tense silence.","glace|core,hero|12"]]},
+{id:"p4",titre:"The Guardians of Elmora",genre:"Fantasy",annee:2027,duree:"Series · 8 episodes",statut:"In development",
+ accroche:"A hidden kingdom, forgotten guardians, and a shadow that returns.",
+ poster:"foret|glow,trees,particles,hero|13",
+ synopsis:"In the heart of a forest no one can find, the kingdom of Elmora is protected by three guardians. When the ancient shadow awakens, young Lyra inherits the role of her missing mother. Episode after episode, she builds a team, learns to master magic and discovers which of her loved ones serves the shadow.",
+ persos:[["Lyra","New guardian","Nature magic","Stubborn and loyal, she wants to find her mother."],["Garrick","Knight","Enchanted sword","A cautious old warrior, a mentor in spite of himself."],["The Shadow","Antagonist","Illusions and possession","A faceless presence that takes the shape of the people we love."]],
+ scenes:[["The Living Forest","Lyra walks between giant glowing trees, golden particles floating, the camera moving from an aerial shot down to ground level. Calm atmosphere, flute music.","foret|glow,trees,particles,hero|14"],["The Guardians' Duel","Garrick fights a possessed knight on a stone bridge, blue sparks, fast side tracking shot, thunder in the distance.","nuit|stars,lightning,bridge,duo|15"],["The Shadow Awakens","A black mist rises from the ground and takes the shape of a giant. Low-angle shot, purple lightning, the trees twisting.","nuit|lightning,trees,mist,giant,hero|16"]]}
+];
+
+/* ---------- engine ---------- */
+const $=s=>document.querySelector(s);
+const PAL={feu:["#12060c","#8a1020","#ff9a2e"],glace:["#050f26","#1c4f98","#7fd6ff"],or:["#24140a","#b8681a","#ffd978"],foret:["#03120d","#0f6048","#a6ffb8"],nuit:["#0d0618","#4f1f86","#d29bff"],gris:["#0a0b10","#3d4354","#b9c4d6"]};
+let _i=0;
+function art(spec){
+ const [p,e,sd]=spec.split("|"),[a,b,c]=PAL[p],id="g"+(++_i);let s=(+sd)*7+3;
+ const R=n=>{s=(s*9301+49297)%233280;return s/233280*n};
+ const H=(x,k)=>`<g transform="translate(${x} 88) scale(${k})" fill="#04050a" stroke="${c}" stroke-width=".35"><circle cy="-34" r="3.2"/><path d="M-5,-30L5,-30 7,-14 4,0 1,0 0,-10 -1,0 -4,0 -7,-14Z"/><path d="M-5,-29L-17,-5 -7,-13Z"/></g>`;
+ const F={
+  stars:()=>Array.from({length:30},()=>`<circle cx="${R(160)}" cy="${R(50)}" r="${R(.7)+.2}" fill="#fff" opacity=".7"/>`).join(""),
+  glow:()=>`<circle cx="${70+R(20)}" cy="42" r="36" fill="url(#${id}r)"/>`,
+  moons:()=>`<circle cx="55" cy="22" r="9" fill="${c}" opacity=".85"/><circle cx="108" cy="30" r="5" fill="#fff" opacity=".7"/>`,
+  city:()=>{let x=-5,o="";while(x<165){const w=6+R(10),h=15+R(40);o+=`<rect x="${x}" y="${90-h}" width="${w}" height="${h}" fill="#05060a"/>`;for(let k=0;k<3;k++)o+=`<rect x="${x+1+R(w-3)}" y="${90-h+3+R(h-6)}" width="1" height="1.4" fill="${c}" opacity=".8"/>`;x+=w+1}return o},
+  ships:()=>[30,78,124].map((x,i)=>`<g transform="translate(${x+R(10)} ${14+i*7+R(5)})"><ellipse rx="16" ry="3" fill="#0a0c14"/><ellipse rx="7" ry="3.5" cy="-2" fill="#141826"/><ellipse rx="10" ry="1" cy="2" fill="${c}" opacity=".8"/></g>`).join(""),
+  fire:()=>[48,82,116].map(x=>`<circle cx="${x+R(10)}" cy="${76+R(8)}" r="${10+R(8)}" fill="url(#${id}f)"/>`).join(""),
+  hero:()=>H(80,1),duo:()=>H(64,.9)+H(98,.9),trio:()=>H(56,.8)+H(80,1)+H(106,.85),
+  bridge:()=>`<path d="M0,38Q80,72 160,38" stroke="#05060a" fill="none" stroke-width="1.2"/><rect y="62" width="160" height="28" fill="#05060a"/><rect x="26" y="30" width="4" height="40" fill="#05060a"/><rect x="130" y="30" width="4" height="40" fill="#05060a"/>`,
+  corridor:()=>`<path d="M0,0L58,28V62L0,90ZM160,0L102,28V62L160,90Z" fill="#0a0e18"/><rect x="58" y="28" width="44" height="34" fill="${c}" opacity=".5"/>`,
+  beam:()=>`<polygon points="68,0 92,0 118,90 42,90" fill="${c}" opacity=".22"/>`,
+  particles:()=>Array.from({length:28},()=>`<circle cx="${R(160)}" cy="${R(90)}" r="${R(.9)+.3}" fill="${c}" opacity=".8"/>`).join(""),
+  islands:()=>[34,82,126].map(x=>`<g transform="translate(${x+R(6)} ${52+R(18)})"><ellipse rx="14" ry="3" fill="#2a1a10"/><path d="M-14,0L0,16 14,0Z" fill="#150c08"/></g>`).join("")+`<ellipse cx="40" cy="86" rx="50" ry="8" fill="#fff" opacity=".18"/><ellipse cx="120" cy="88" rx="50" ry="8" fill="#fff" opacity=".18"/>`,
+  ruines:()=>[30,62,100,130].map(x=>`<rect x="${x}" y="${30+R(24)}" width="7" height="70" fill="#120a05"/>`).join(""),
+  dunes:()=>`<path d="M0,90V70Q40,60 80,72T160,68V90Z" fill="#0a0b10"/><path d="M0,90V80Q50,70 100,82T160,78V90Z" fill="#14161e"/>`,
+  drones:()=>Array.from({length:16},()=>{const x=R(150),y=R(45);return `<g transform="translate(${x} ${y})"><path d="M0,0L4,2 0,4Z" fill="#05060a"/><circle cx="2" cy="2" r=".8" fill="#f33"/></g>`}).join(""),
+  core:()=>`<circle cx="80" cy="45" r="34" fill="url(#${id}r)"/><circle cx="80" cy="45" r="22" fill="none" stroke="#fff" stroke-width=".5" opacity=".6"/><circle cx="80" cy="45" r="11" fill="#fff"/>`,
+  trees:()=>Array.from({length:9},(_,i)=>{const x=i*20+R(8)-4;return `<rect x="${x}" y="0" width="${4+R(4)}" height="90" fill="#020a07"/><ellipse cx="${x+3}" cy="${R(30)}" rx="14" ry="6" fill="#03130d"/>`}).join(""),
+  lightning:()=>`<polyline points="92,0 82,22 90,24 74,52" fill="none" stroke="#fff" stroke-width="1.2"/><polyline points="30,0 24,16 30,18 20,34" fill="none" stroke="${c}" stroke-width=".8"/>`,
+  mist:()=>`<ellipse cx="40" cy="84" rx="60" ry="9" fill="#000" opacity=".5"/><ellipse cx="125" cy="86" rx="55" ry="9" fill="#000" opacity=".5"/>`,
+  giant:()=>`<path d="M52,90Q52,40 80,12Q108,40 108,90Z" fill="#05030a" opacity=".92"/><circle cx="71" cy="32" r="1.6" fill="${c}"/><circle cx="89" cy="32" r="1.6" fill="${c}"/>`
+ };
+ return `<svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset=".6" stop-color="${b}"/><stop offset="1" stop-color="${a}"/></linearGradient><radialGradient id="${id}r"><stop offset="0" stop-color="${c}" stop-opacity=".9"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient><radialGradient id="${id}f"><stop offset="0" stop-color="#fff2a8"/><stop offset=".4" stop-color="#ff8a2a"/><stop offset="1" stop-color="#ff3a00" stop-opacity="0"/></radialGradient></defs><rect width="160" height="90" fill="url(#${id})"/>${e.split(",").map(k=>F[k]?F[k]():"").join("")}</svg>`;
+}
+const ph=(spec,label)=>`<div class="ph">${art(spec)}<span>${label}</span></div>`;
+
+document.title=NOM+" – Productions";
+$("#top").insertAdjacentHTML("afterbegin",art("feu|stars,glow,ships,city,fire,hero|5"));
+$("#navLogo").textContent=$("#hName").textContent=$("#fName").textContent=NOM;
+$("#hSlogan").textContent=SLOGAN;$("#about").textContent=APROPOS;$("#yr").textContent=new Date().getFullYear();
+$("#svc").innerHTML=SERVICES.map(s=>`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("");
+$("#soc").innerHTML=[["Instagram",INSTAGRAM],["YouTube",YOUTUBE],["TikTok",TIKTOK]].filter(r=>r[1]).map(r=>`<a href="${r[1]}" target="_blank" rel="noopener">${r[0]}</a>`).join("");
+if(TELEPHONE)$("#tel").innerHTML=`<a href="tel:${TELEPHONE.replace(/[^+\d]/g,"")}">${TELEPHONE}</a>`;
+$("#mail").href=`mailto:${EMAIL}?subject=${encodeURIComponent("Application – "+NOM)}&body=${encodeURIComponent("Hello,\n\nI would like to apply.\nName:\nRole:\nPortfolio link:\n\nThank you.")}`;
+const wa=t=>`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
+$("#wa").href=wa("Hello "+NOM+", I am contacting you from your website.");
+
+const genres=["All",...new Set(PROJETS.map(p=>p.genre))];
+function grid(f){
+ $("#filters").innerHTML=genres.map(g=>`<button class="${g===f?"on":""}" data-g="${g}">${g}</button>`).join("");
+ $("#grid").innerHTML=PROJETS.filter(p=>f==="All"||p.genre===f).map(p=>`<button class="card" data-id="${p.id}">${ph(p.poster,p.titre)}<h3>${p.titre}</h3><small>${p.genre} · ${p.annee}</small></button>`).join("");
+}
+grid("All");
+$("#filters").onclick=e=>{if(e.target.dataset.g)grid(e.target.dataset.g)};
+$("#grid").onclick=e=>{const c=e.target.closest(".card");if(c)ouvrir(c.dataset.id)};
+
+function ouvrir(id){
+ const p=PROJETS.find(x=>x.id===id);
+ $("#mBody").innerHTML=`
+ <div class="top">${ph(p.poster,p.titre)}<div><h2>${p.titre}</h2><p class="meta">${p.genre} · ${p.annee} · ${p.duree} · ${p.statut}</p><p class="tag">${p.accroche}</p><p>${p.synopsis}</p>
+ <p style="margin-top:20px"><a class="btn wa" target="_blank" rel="noopener" href="${wa("Hello, I would like a project similar to “"+p.titre+"”.")}">Want a similar project? Message us</a></p></div></div>
+ <h2 class="sub">The characters</h2><div class="chars">${p.persos.map(c=>`<div><h3>${c[0]}</h3><em>${c[1]} · ${c[2]}</em><p>${c[3]}</p></div>`).join("")}</div>
+ <h2 class="sub">The scenes</h2>${p.scenes.map(s=>`<div class="scene">${ph(s[2],s[0])}<div><h3>${s[0]}</h3><p>${s[1]}</p></div></div>`).join("")}
+ <h2 class="sub">From idea to screen</h2><div class="tl">${ETAPES.map(e=>`<div class="step"><div><h3>${e[0]}</h3><p>${e[1]}</p></div>${ph(e[2],e[0])}</div>`).join("")}</div>
+ <h2 class="sub">The team</h2><p style="margin-bottom:60px">A ${NOM} production. Directing, writing, visual effects and music by our in-house teams.</p>`;
+ const m=$("#m");m.classList.add("open");m.scrollTop=0;document.body.style.overflow="hidden";$("#x").focus();
+}
+const fermer=()=>{$("#m").classList.remove("open");document.body.style.overflow=""};
+$("#x").onclick=fermer;
+document.addEventListener("keydown",e=>{if(e.key==="Escape")fermer()});
+
+/* ---------- pull to refresh ---------- */
+const ptr=document.createElement("div");ptr.id="ptr";ptr.innerHTML="<span>↻</span>";document.body.appendChild(ptr);
+let y0=0,d=0,on=false;
+addEventListener("touchstart",e=>{y0=e.touches[0].clientY;d=0;on=scrollY<=0&&!$("#m").classList.contains("open")},{passive:true});
+addEventListener("touchmove",e=>{if(!on)return;d=e.touches[0].clientY-y0;if(d>0){ptr.style.transition="none";ptr.style.opacity=Math.min(d/90,1);ptr.style.transform=`translateY(${Math.min(d/2.2,80)-40}px) rotate(${d*3}deg)`}},{passive:true});
+addEventListener("touchend",()=>{ptr.style.transition="";if(on&&d>110){ptr.classList.add("spin");ptr.style.transform="translateY(40px)";ptr.style.opacity=1;setTimeout(()=>location.reload(),600)}else{ptr.style.transform="translateY(-60px)";ptr.style.opacity=0}d=0;on=false});
+</script>
+</body></html>
