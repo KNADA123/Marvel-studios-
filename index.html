@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07080d">
+<title>Productions – Action &amp; Animation Films</title>
+<meta name="description" content="Production house for action, animation and sci-fi films. Explore our portfolio and join the team.">
+<meta property="og:title" content="Productions – Action &amp; Animation Films">
+<meta property="og:description" content="Discover our films, characters and behind-the-scenes process.">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@600;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#07080d;--panel:#11131c;--red:#c8102e;--gold:#e8b84a;--bone:#f2ede4;--steel:#8a93a6;--serif:Cinzel,Georgia,serif;--disp:'Bebas Neue',Impact,sans-serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}[hidden]{display:none!important}
+html,body{overscroll-behavior-y:contain}
+body{background:var(--ink);color:var(--bone);font:400 17px/1.7 Barlow,system-ui,sans-serif}
+h1,h2,h3{font-weight:400;line-height:1.05}
+h2{font:800 clamp(24px,5vw,40px)/1.15 var(--serif);letter-spacing:.14em;text-transform:uppercase;margin-bottom:34px}
+h2:after{content:"";display:block;width:70px;height:3px;background:var(--red);margin-top:14px}
+h3{font-family:var(--disp);letter-spacing:.06em}
+.k{font:600 13px Barlow,sans-serif;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.w{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding:76px 0}p{max-width:68ch}
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 20px;background:linear-gradient(#07080def,#07080d00)}
+nav div{display:flex;align-items:center;gap:18px}
+nav a.l{color:var(--bone);text-decoration:none;font:600 13px Barlow,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.logo{font:26px var(--disp);letter-spacing:.1em;text-decoration:none;color:var(--gold)}
+.btn{display:inline-block;padding:13px 26px;background:var(--red);color:#fff;text-decoration:none;font:600 15px Barlow,sans-serif;letter-spacing:.12em;text-transform:uppercase;border:0;border-radius:3px;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{background:#e0153a;transform:translateY(-2px)}
+.btn.alt{background:transparent;border:2px solid var(--gold);color:var(--gold)}.btn.wa{background:#1fa855}
+.hero,.banner{display:flex;align-items:center;position:relative;overflow:hidden;background:var(--ink)}
+.hero{min-height:100svh}.banner{min-height:62svh}
+.hero>svg,.banner>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero:after,.banner:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,var(--ink))}
+.hero .w,.banner .w{position:relative;z-index:2;padding-top:90px;padding-bottom:40px;width:100%}
+.hero h1,.banner h1{font-family:var(--disp);letter-spacing:.05em;background:linear-gradient(#fff,#e8b84a 60%,#a8731a);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 28px #c8102ebb)}
+.hero h1{font-size:clamp(60px,15vw,160px);line-height:.95;animation:rise 1.1s cubic-bezier(.2,.8,.2,1) both}
+.banner h1{font-size:clamp(44px,10vw,100px);line-height:1}
+.slogan{font:600 clamp(14px,2.6vw,20px) Barlow,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:16px 0 32px;animation:rise 1.1s .25s cubic-bezier(.2,.8,.2,1) both}
+.hero .btn{animation:rise 1.1s .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.filters button{padding:8px 18px;background:var(--panel);color:var(--steel);border:1px solid #2a2e3d;border-radius:99px;cursor:pointer;font:600 13px Barlow,sans-serif;letter-spacing:.15em;text-transform:uppercase}
+.filters button.on{background:var(--gold);color:#111;border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+.card{display:block;color:inherit;text-decoration:none}
+.card .ph{aspect-ratio:2/3;border-radius:6px;transition:transform .35s,box-shadow .35s}
+.card:hover .ph,.card:focus-visible .ph{transform:scale(1.04);box-shadow:0 0 0 2px var(--gold),0 14px 40px #c8102e66}
+.card h3{font-size:30px;margin:14px 0 2px}.card small{color:var(--steel);letter-spacing:.1em;text-transform:uppercase;font-size:13px}
+.card em{display:block;color:var(--gold);font-size:14px;margin-top:6px;font-style:normal;letter-spacing:.12em;text-transform:uppercase}
+.ph{position:relative;overflow:hidden;background:#111;display:flex;align-items:flex-end}
+.ph svg{position:absolute;inset:0;width:100%;height:100%}
+.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,#000b)}
+.ph span{position:relative;z-index:2;padding:12px;font:24px var(--disp);color:#fff;letter-spacing:.06em;text-shadow:0 2px 8px #000}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.services div{padding:24px;background:var(--panel);border-left:3px solid var(--red)}
+.services h3{font-size:28px;color:var(--gold);margin-bottom:6px}
+.join{background:linear-gradient(120deg,#5c0a14,#14204a)}
+.form{display:grid;grid-template-columns:1fr;gap:16px;margin-top:10px;background:#07080dcc;padding:22px;border:1px solid #2a2e3d;border-radius:6px}
+@media(min-width:760px){.form{grid-template-columns:1fr 1fr}}
+.form label{display:flex;flex-direction:column;gap:6px;font:600 13px Barlow,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}
+.form input,.form select,.form textarea{width:100%;padding:12px;background:var(--panel);color:var(--bone);border:1px solid #2a2e3d;border-radius:4px;font:400 16px Barlow,sans-serif;letter-spacing:0;text-transform:none}
+.form .full{grid-column:1/-1}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+#status{color:var(--gold);min-height:24px}
+.contact{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+footer{padding:44px 0 90px;color:var(--steel);text-align:center;font-size:15px}footer a{margin:0 10px}
+.waf{position:fixed;right:16px;bottom:16px;z-index:40;width:58px;height:58px;border-radius:50%;background:#1fa855;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px #000a;transition:transform .2s}
+.waf:hover{transform:scale(1.08)}
+.back{color:var(--gold);text-decoration:none;font:600 13px Barlow,sans-serif;letter-spacing:.2em;text-transform:uppercase;display:inline-block;margin-bottom:18px}
+.meta{color:var(--gold);letter-spacing:.12em;text-transform:uppercase;font-size:14px;margin-top:12px}
+.top{display:grid;gap:30px;grid-template-columns:1fr}
+@media(min-width:760px){.top{grid-template-columns:280px 1fr}}
+.top .ph{aspect-ratio:2/3;border-radius:6px;max-width:280px}
+.tag{font:italic 600 24px/1.4 var(--serif);margin-bottom:16px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.facts div{background:var(--panel);padding:14px 16px;border-left:3px solid var(--gold)}
+.facts b{display:block;color:var(--gold);font:600 12px Barlow,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.scene{display:grid;gap:18px;margin-bottom:40px;grid-template-columns:1fr}
+@media(min-width:760px){.scene{grid-template-columns:1.2fr 1fr;align-items:center}.scene:nth-child(even) .ph{order:2}}
+.scene .ph{aspect-ratio:16/9;border-radius:6px}
+.scene h3{font-size:34px;color:var(--gold);margin-bottom:8px}.scene small{display:block;color:var(--steel);letter-spacing:.2em;text-transform:uppercase;font-size:12px;margin-bottom:6px}
+.chars{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.chars div{background:var(--panel);padding:20px;border-top:3px solid var(--red)}
+.chars h3{font-size:32px;color:var(--gold);margin-bottom:4px}
+.chars em{color:var(--steel);display:block;font-size:14px;margin-bottom:8px;letter-spacing:.08em;text-transform:uppercase;font-style:normal}
+.notes{background:var(--panel);padding:24px;border-left:3px solid var(--red);font-size:18px}
+.tl{border-left:2px solid var(--red);padding-left:26px}
+.step{display:grid;gap:14px;grid-template-columns:1fr;margin-bottom:28px;position:relative}
+.step:before{content:"";position:absolute;left:-34px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--gold)}
+@media(min-width:760px){.step{grid-template-columns:1fr 240px;align-items:center}}
+.step .ph{aspect-ratio:16/9;border-radius:6px}.step h3{font-size:28px}
+.next{display:block;margin-top:50px;padding:28px;background:var(--panel);color:inherit;text-decoration:none;border:1px solid #2a2e3d;border-radius:6px}
+.next small{color:var(--gold);letter-spacing:.25em;text-transform:uppercase;font-size:12px}.next h3{font-size:38px}
+#ptr{position:fixed;top:0;left:50%;z-index:60;width:42px;height:42px;margin-left:-21px;border-radius:50%;background:var(--panel);border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:22px;transform:translateY(-60px);opacity:0;pointer-events:none;transition:transform .25s,opacity .25s}
+#ptr.spin span{display:block;animation:sp .7s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+</style></head>
+<body>
+<nav><a class="logo" href="#top" id="navLogo"></a><div><a class="l" href="#portfolio">Productions</a><a class="btn" href="#join">Join us</a></div></nav>
+
+<main id="home">
+<header class="hero" id="top"><div class="w"><p class="k">A film production house</p><h1 id="hName"></h1><p class="slogan" id="hSlogan"></p><a class="btn" href="#portfolio">See our productions</a></div></header>
+<section id="about"><div class="w"><h2>Who we are</h2><p id="about-t"></p></div></section>
+<section id="portfolio"><div class="w"><h2>Our productions</h2><div class="filters" id="filters"></div><div class="grid" id="grid"></div></div></section>
+<section id="services"><div class="w"><h2>What we do</h2><div class="services" id="svc"></div></div></section>
+<section class="join" id="join"><div class="w"><h2>Join our studio</h2>
+<p style="margin-bottom:26px">Actor, animator, editor, writer or technician: fill in the form below with your details and cover letter, and we will receive your application by email. Need more information first? Chat with us directly on WhatsApp.</p>
+<form id="form" class="form">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<label>Full name<input name="name" required autocomplete="name"></label>
+<label>Email<input name="email" type="email" required autocomplete="email"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+<label>Country and city<input name="city"></label>
+<label>Role you apply for<select name="role"><option>Actor / Actress</option><option>Animator</option><option>Director</option><option>Screenwriter</option><option>Video editor</option><option>Visual effects artist</option><option>Sound / Music</option><option>Camera / Lighting</option><option>Other</option></select></label>
+<label>Portfolio or showreel link<input name="link" type="url" placeholder="https://"></label>
+<label class="full">Cover letter<textarea name="letter" required rows="7" placeholder="Tell us who you are, your experience and why you want to join our studio."></textarea></label>
+<div class="full row"><button class="btn" type="submit">Send my application</button></div>
+<p class="full" id="status" role="status"></p>
+</form>
+<div class="contact"><a class="btn wa" id="wa" href="#" target="_blank" rel="noopener">Chat with us on WhatsApp</a></div>
+</div></section>
+</main>
+
+<main id="page" hidden></main>
+
+<footer><div class="w"><div id="soc"></div><p style="margin:12px auto 0">© <span id="yr"></span> <span id="fName"></span> – All rights reserved.</p></div></footer>
+<a class="waf" id="waf" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" width="30" height="30" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg></a>
+
+<script>
+/* ╔══════════════════════════════════════════════════════════╗
+   ║   PARTIES À REMPLACER (SEULEMENT CES LIGNES)             ║
+   ╚══════════════════════════════════════════════════════════╝ */
+const NOM="MARVEL STUDIOS";                         // 1. Nom de l'agence
+const SLOGAN="NO LIMITS.NO FEAR.JUST ACTION";         // 2. Slogan
+const EMAIL="marvel.groupco.ent@gmail.com";                    // 3. E-mail qui reçoit les candidatures
+const WHATSAPP_LIEN="https://wa.me/message/XHMZXIFNNIZOE1";   // 4. Ton lien WhatsApp (contact direct seulement)
+const TIKTOK="https://www.tiktok.com/@marvel_studio56";    // 5. Ton lien TikTok
+const INSTAGRAM="";                                   // 6. Optionnel (laisse vide pour ne rien afficher)
+const YOUTUBE="";                                     // 7. Optionnel (laisse vide pour ne rien afficher)
+const APROPOS="We are an independent production house specializing in action films, animation and science fiction. Our team brings together writers, directors, animators and visual effects artists around one ambition: to create epic worlds and unforgettable heroes.";  // 8. Texte « Who we are »
+/* ╔══════════════════════════════════════════════════════════╗
+   ║   FIN : NE RIEN CHANGER EN DESSOUS                       ║
+   ╚══════════════════════════════════════════════════════════╝ */
+
+const SERVICES=[["Film production","From script to release, we produce action and sci-fi feature films."],["Animation","Animated series and short films in 2D and 3D."],["Visual effects","Explosions, creatures, digital sets and spectacular chase scenes."],["Ads and music videos","Trailers, commercials and cinematic music videos."]];
+const ETAPES=[
+["Script writing","The concept becomes a story: heroes, conflict, twists and a powerful ending.","or|glow,particles|21"],
+["Storyboard and art direction","Every shot is drawn in advance: framing, camera movement and color palette.","gris|beam,particles|22"],
+["Character design","Costumes, armor, silhouettes and powers are designed and tested in sketches.","glace|glow,hero|23"],
+["Shooting or animation","On set in front of a green screen with stunts, or frame by frame in animation.","feu|beam,fire,hero|24"],
+["Visual effects","Explosions, energy, creatures and digital sets are added shot by shot.","nuit|glow,city,lightning|25"],
+["Editing","The rhythm takes shape: fast cuts for action, long takes for emotion.","glace|beam,particles|26"],
+["Music and sound mixing","An orchestral score, impact sound effects and voices are mixed together.","or|glow,particles,stars|27"],
+["Color grading and release","Colors are balanced, then the film is exported for cinema and online.","feu|glow,city|28"]];
+const PROJETS=[
+{id:"p1",titre:"AEGIS: The Last Bastion",genre:"Action",annee:2026,duree:"2 h 05",statut:"In production",
+ accroche:"When the sky opens, only one team stands between the city and the void.",
+ poster:"feu|stars,glow,ships,city,fire,trio|1",
+ synopsis:"An alien fleet takes position above the metropolis of Orion. Captain Aegis, a former elite pilot, assembles a team of heroes who have nothing in common. As the first defenses fall, they discover the invaders are after an energy source hidden beneath the city. In a final assault on the mothership, the team must sacrifice downtown to save its people.",
+ details:[["Format","Feature film · 2.39:1 widescreen"],["Shooting","Studio stages, green screen and practical stunts"],["Music","Full orchestral score with electronic textures"],["Release","2026 · Cinemas and streaming"],["Rating","PG-13 · Action violence"]],
+ persos:[["Captain Aegis","Team leader","Energy-shield armor","An elite pilot, calm under fire, ready to do anything to protect his team."],["Nova","Scout","Speed and flight","An impulsive young recruit who sees attacks before they happen."],["Black Titan","Heavy hitter","Superhuman strength","Aegis's former rival, broken by war, looking for redemption."]],
+ scenes:[["The Bridge Collapse","Opening set piece","Night over Orion, alien ships tear through the sky. Aegis charges through explosions on the great suspension bridge as the camera tracks backward. Orange firelight washes over the steel cables, and time slows as his energy shield absorbs a direct hit.","","feu|glow,ships,bridge,fire,hero|2"],["The Team Assembles","Act one turning point","On a skyscraper rooftop, the three heroes meet for the first time in strong wind and dust. A wide low-angle shot frames them against a blood-red sky. No music, only the distant hum of the fleet, then the first laser strikes.","","feu|stars,ships,city,trio|3"],["Duel on the Mothership","Mid-film action sequence","In a metal corridor lit in cold blue, Black Titan fights a giant alien guard. Handheld camera, impacts cracking the walls, sparks flying. The sequence ends in slow motion on the final blow, with the sound cut to a single deep bass note.","","glace|corridor,beam,fire,duo|4"],["Sacrifice of Downtown","Climax","The team triggers the energy core to destroy the mothership. Aegis runs against a wave of fire while civilians escape. A long take follows him from above as the skyline collapses behind him in golden light.","","feu|glow,city,fire,ships,hero|17"]],
+ notes:"AEGIS was designed as a practical-first action film: real stunts, real fire effects on a controlled set, then digital extensions for the alien fleet. Every fight is choreographed shot by shot to keep the action readable."},
+{id:"p2",titre:"Kairo and the Ancient Spark",genre:"Animation",annee:2026,duree:"1 h 30",statut:"In production",
+ accroche:"A boy, a thousand-year-old crystal and a power he cannot yet control.",
+ poster:"or|glow,islands,particles,duo|5",
+ synopsis:"Kairo, 12, finds a glowing crystal in the ruins of a temple. He inherits an ancient power coveted by the lord Morvane. Guided by master Orun and the thief Zephyra, he crosses deserts, floating forests and glass cities. At the top of the sacred mountain, he learns that true power is choosing when not to use it.",
+ details:[["Format","Animated feature · 3D stylized"],["Animation","Hand-painted textures with fluid character acting"],["Music","Warm orchestral themes with flutes and choir"],["Release","2026 · Cinemas and streaming"],["Rating","All ages · Family adventure"]],
+ persos:[["Kairo","Hero","Control of light","Curious, brave and clumsy, he learns by falling."],["Master Orun","Mentor","Wisdom and illusions","Guardian of the temple, he hides a secret about the crystal."],["Zephyra","Ally","Speed and agility","A thief with a big heart, more attached to Kairo than she admits."]],
+ scenes:[["The Discovery","Opening sequence","In a crumbled temple, a ray of sun strikes the crystal. Kairo walks forward slowly, golden dust floating in the air. Soft music rises as the camera tilts down to his hands closing around the light.","","or|ruines,beam,particles,hero|6"],["Race Across the Floating Islands","Chase sequence","Kairo and Zephyra leap from rock to rock above a sea of clouds. Dizzying wide shots, vivid colors, clothes whipped by the wind. The music speeds up with every jump until Kairo almost falls.","","glace|glow,islands,duo|7"],["Facing Morvane","Confrontation","In a hall of black glass, Morvane unleashes a wave of shadow. Kairo raises the crystal and the hall lights up in white. Slow motion, then silence just before impact.","","nuit|glow,beam,particles,hero|8"],["The Sacred Mountain","Finale","At the summit, Kairo has the power to end the war, but chooses to lower the crystal. The light fades gently into sunrise, and the whole valley blooms below him in warm gold.","","or|glow,islands,beam,hero|18"]],
+ notes:"The look mixes hand-painted textures with 3D characters, so every frame feels like a moving illustration. The light of the crystal is the main storytelling tool: it changes color with Kairo's emotions."},
+{id:"p3",titre:"War of the Two Worlds",genre:"Sci-Fi",annee:2027,duree:"2 h 20",statut:"In writing",
+ accroche:"Two planets, one border, and a single message to decode before dawn.",
+ poster:"gris|moons,glow,dunes,duo|9",
+ synopsis:"Earth and the colony of Kessor have been in a cold war for thirty years. Commander Vex intercepts a signal proving that both sides are being manipulated by an artificial intelligence. With Sentinel X-9, a deserter robot, she crosses the forbidden zone to reach the AI's core, while both fleets prepare to fire.",
+ details:[["Format","Feature film · IMAX-ready"],["Shooting","Desert locations and large virtual sets"],["Music","Cold synth score with deep percussion"],["Release","2027 · Cinemas"],["Rating","PG-13 · Sci-fi action"]],
+ persos:[["Commander Vex","Military leader","Strategist and elite marksman","Disciplined, she doubts her orders for the first time."],["Sentinel X-9","Deserter robot","Built-in weapons and shield","Programmed to kill, he learns to protect."],["Dr. Ilan Reyes","Scientist","Signal decoding","The only one who understands the signal, he is hunted by both sides."]],
+ scenes:[["The Forbidden Zone","Opening sequence","A gray desert under two moons. Vex and X-9 walk between giant ship wrecks. A very wide shot makes them tiny, cold lighting, distant sirens echo across the dunes.","","gris|stars,moons,dunes,duo|10"],["Drone Combat","Action sequence","A swarm of drones dives at the convoy. X-9 opens fire in short, nervous shots, blue bolts against orange explosions, the camera circling Vex as she fights back.","","glace|stars,drones,fire,duo|11"],["The Core","Climax","Inside a sphere of white light, the AI speaks in a calm voice. Vex and the core face each other in a locked-off shot, reflections in her eyes, tense silence.","","glace|core,hero|12"],["Two Fleets, One Choice","Finale","Both fleets have their weapons ready. Vex broadcasts the truth to every ship at once. Close-ups of commanders lowering their hands, and the first sunrise light over the battlefield.","","feu|stars,ships,drones,glow|19"]],
+ notes:"The film plays like a thriller in a war setting: small scenes, tight shots, and big reveals. Sentinel X-9 is performed by an actor in motion capture, so the robot's emotion feels human."},
+{id:"p4",titre:"The Guardians of Elmora",genre:"Fantasy",annee:2027,duree:"Series · 8 episodes",statut:"In development",
+ accroche:"A hidden kingdom, forgotten guardians, and a shadow that returns.",
+ poster:"foret|glow,trees,particles,hero|13",
+ synopsis:"In the heart of a forest no one can find, the kingdom of Elmora is protected by three guardians. When the ancient shadow awakens, young Lyra inherits the role of her missing mother. Episode after episode, she builds a team, learns to master magic and discovers which of her loved ones serves the shadow.",
+ details:[["Format","Limited series · 8 × 52 min"],["Shooting","Forest locations and studio sets"],["Music","Folk-inspired score with flutes and strings"],["Release","2027 · Streaming"],["Rating","TV-14 · Dark fantasy"]],
+ persos:[["Lyra","New guardian","Nature magic","Stubborn and loyal, she wants to find her mother."],["Garrick","Knight","Enchanted sword","A cautious old warrior, a mentor in spite of himself."],["The Shadow","Antagonist","Illusions and possession","A faceless presence that takes the shape of the people we love."]],
+ scenes:[["The Living Forest","Episode 1","Lyra walks between giant glowing trees, golden particles floating around her. The camera moves from an aerial shot down to ground level. Calm atmosphere, a lone flute melody.","","foret|glow,trees,particles,hero|14"],["The Guardians' Duel","Episode 4","Garrick fights a possessed knight on a stone bridge, blue sparks, a fast side-tracking shot, thunder in the distance. The knight's eyes glow black, the first sign that the Shadow is close.","","nuit|stars,lightning,bridge,duo|15"],["The Shadow Awakens","Episode 6","A black mist rises from the ground and takes the shape of a giant. Low-angle shot, purple lightning, the trees twisting around Lyra, who stands her ground.","","nuit|lightning,trees,mist,giant,hero|16"],["Lyra's Choice","Season finale","Lyra must choose between saving her mother and sealing the Shadow forever. A slow, silent close-up, then the forest lights up one tree at a time as she raises her hands.","","foret|glow,trees,particles,duo|20"]],
+ notes:"The series is built around practical locations, real forests and handmade costumes, with digital magic used sparingly. Each episode ends on a visual image strong enough to be a poster."}
+];
+
+/* ---------- engine ---------- */
+const $=s=>document.querySelector(s);
+const PAL={feu:["#12060c","#8a1020","#ff9a2e"],glace:["#050f26","#1c4f98","#7fd6ff"],or:["#24140a","#b8681a","#ffd978"],foret:["#03120d","#0f6048","#a6ffb8"],nuit:["#0d0618","#4f1f86","#d29bff"],gris:["#0a0b10","#3d4354","#b9c4d6"]};
+let _i=0;
+function art(spec){
+ const [p,e,sd]=spec.split("|"),[a,b,c]=PAL[p],id="g"+(++_i);let s=(+sd)*7+3;
+ const R=n=>{s=(s*9301+49297)%233280;return s/233280*n};
+ const H=(x,k)=>`<g transform="translate(${x} 88) scale(${k})" fill="#04050a" stroke="${c}" stroke-width=".35"><circle cy="-34" r="3.2"/><path d="M-5,-30L5,-30 7,-14 4,0 1,0 0,-10 -1,0 -4,0 -7,-14Z"/><path d="M-5,-29L-17,-5 -7,-13Z"/></g>`;
+ const F={
+  stars:()=>Array.from({length:30},()=>`<circle cx="${R(160)}" cy="${R(50)}" r="${R(.7)+.2}" fill="#fff" opacity=".7"/>`).join(""),
+  glow:()=>`<circle cx="${70+R(20)}" cy="42" r="36" fill="url(#${id}r)"/>`,
+  moons:()=>`<circle cx="55" cy="22" r="9" fill="${c}" opacity=".85"/><circle cx="108" cy="30" r="5" fill="#fff" opacity=".7"/>`,
+  city:()=>{let x=-5,o="";while(x<165){const w=6+R(10),h=15+R(40);o+=`<rect x="${x}" y="${90-h}" width="${w}" height="${h}" fill="#05060a"/>`;for(let k=0;k<3;k++)o+=`<rect x="${x+1+R(w-3)}" y="${90-h+3+R(h-6)}" width="1" height="1.4" fill="${c}" opacity=".8"/>`;x+=w+1}return o},
+  ships:()=>[30,78,124].map((x,i)=>`<g transform="translate(${x+R(10)} ${14+i*7+R(5)})"><ellipse rx="16" ry="3" fill="#0a0c14"/><ellipse rx="7" ry="3.5" cy="-2" fill="#141826"/><ellipse rx="10" ry="1" cy="2" fill="${c}" opacity=".8"/></g>`).join(""),
+  fire:()=>[48,82,116].map(x=>`<circle cx="${x+R(10)}" cy="${76+R(8)}" r="${10+R(8)}" fill="url(#${id}f)"/>`).join(""),
+  hero:()=>H(80,1),duo:()=>H(64,.9)+H(98,.9),trio:()=>H(56,.8)+H(80,1)+H(106,.85),
+  bridge:()=>`<path d="M0,38Q80,72 160,38" stroke="#05060a" fill="none" stroke-width="1.2"/><rect y="62" width="160" height="28" fill="#05060a"/><rect x="26" y="30" width="4" height="40" fill="#05060a"/><rect x="130" y="30" width="4" height="40" fill="#05060a"/>`,
+  corridor:()=>`<path d="M0,0L58,28V62L0,90ZM160,0L102,28V62L160,90Z" fill="#0a0e18"/><rect x="58" y="28" width="44" height="34" fill="${c}" opacity=".5"/>`,
+  beam:()=>`<polygon points="68,0 92,0 118,90 42,90" fill="${c}" opacity=".22"/>`,
+  particles:()=>Array.from({length:28},()=>`<circle cx="${R(160)}" cy="${R(90)}" r="${R(.9)+.3}" fill="${c}" opacity=".8"/>`).join(""),
+  islands:()=>[34,82,126].map(x=>`<g transform="translate(${x+R(6)} ${52+R(18)})"><ellipse rx="14" ry="3" fill="#2a1a10"/><path d="M-14,0L0,16 14,0Z" fill="#150c08"/></g>`).join("")+`<ellipse cx="40" cy="86" rx="50" ry="8" fill="#fff" opacity=".18"/><ellipse cx="120" cy="88" rx="50" ry="8" fill="#fff" opacity=".18"/>`,
+  ruines:()=>[30,62,100,130].map(x=>`<rect x="${x}" y="${30+R(24)}" width="7" height="70" fill="#120a05"/>`).join(""),
+  dunes:()=>`<path d="M0,90V70Q40,60 80,72T160,68V90Z" fill="#0a0b10"/><path d="M0,90V80Q50,70 100,82T160,78V90Z" fill="#14161e"/>`,
+  drones:()=>Array.from({length:16},()=>{const x=R(150),y=R(45);return `<g transform="translate(${x} ${y})"><path d="M0,0L4,2 0,4Z" fill="#05060a"/><circle cx="2" cy="2" r=".8" fill="#f33"/></g>`}).join(""),
+  core:()=>`<circle cx="80" cy="45" r="34" fill="url(#${id}r)"/><circle cx="80" cy="45" r="22" fill="none" stroke="#fff" stroke-width=".5" opacity=".6"/><circle cx="80" cy="45" r="11" fill="#fff"/>`,
+  trees:()=>Array.from({length:9},(_,i)=>{const x=i*20+R(8)-4;return `<rect x="${x}" y="0" width="${4+R(4)}" height="90" fill="#020a07"/><ellipse cx="${x+3}" cy="${R(30)}" rx="14" ry="6" fill="#03130d"/>`}).join(""),
+  lightning:()=>`<polyline points="92,0 82,22 90,24 74,52" fill="none" stroke="#fff" stroke-width="1.2"/><polyline points="30,0 24,16 30,18 20,34" fill="none" stroke="${c}" stroke-width=".8"/>`,
+  mist:()=>`<ellipse cx="40" cy="84" rx="60" ry="9" fill="#000" opacity=".5"/><ellipse cx="125" cy="86" rx="55" ry="9" fill="#000" opacity=".5"/>`,
+  giant:()=>`<path d="M52,90Q52,40 80,12Q108,40 108,90Z" fill="#05030a" opacity=".92"/><circle cx="71" cy="32" r="1.6" fill="${c}"/><circle cx="89" cy="32" r="1.6" fill="${c}"/>`
+ };
+ return `<svg viewBox="0 0 160 90" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset=".6" stop-color="${b}"/><stop offset="1" stop-color="${a}"/></linearGradient><radialGradient id="${id}r"><stop offset="0" stop-color="${c}" stop-opacity=".9"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient><radialGradient id="${id}f"><stop offset="0" stop-color="#fff2a8"/><stop offset=".4" stop-color="#ff8a2a"/><stop offset="1" stop-color="#ff3a00" stop-opacity="0"/></radialGradient></defs><rect width="160" height="90" fill="url(#${id})"/>${e.split(",").map(k=>F[k]?F[k]():"").join("")}</svg>`;
+}
+const ph=(spec,label)=>`<div class="ph">${art(spec)}<span>${label}</span></div>`;
+
+/* ---------- page content ---------- */
+document.title=NOM+" – Productions";
+$("#top").insertAdjacentHTML("afterbegin",art("feu|stars,glow,ships,city,fire,hero|5"));
+$("#navLogo").textContent=$("#hName").textContent=$("#fName").textContent=NOM;
+$("#hSlogan").textContent=SLOGAN;$("#about-t").textContent=APROPOS;$("#yr").textContent=new Date().getFullYear();
+$("#svc").innerHTML=SERVICES.map(s=>`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("");
+$("#soc").innerHTML=[["TikTok",TIKTOK],["Instagram",INSTAGRAM],["YouTube",YOUTUBE]].filter(r=>r[1]).map(r=>`<a href="${r[1]}" target="_blank" rel="noopener">${r[0]}</a>`).join("");
+$("#wa").href=WHATSAPP_LIEN;$("#waf").href=WHATSAPP_LIEN;
+
+/* ---------- portfolio ---------- */
+const genres=["All",...new Set(PROJETS.map(p=>p.genre))];
+function grid(f){
+ $("#filters").innerHTML=genres.map(g=>`<button class="${g===f?"on":""}" data-g="${g}">${g}</button>`).join("");
+ $("#grid").innerHTML=PROJETS.filter(p=>f==="All"||p.genre===f).map(p=>`<a class="card" href="#film-${p.id}">${ph(p.poster,p.titre)}<h3>${p.titre}</h3><small>${p.genre} · ${p.annee}</small><em>View details →</em></a>`).join("");
+}
+grid("All");
+$("#filters").onclick=e=>{if(e.target.dataset.g)grid(e.target.dataset.g)};
+
+/* ---------- project pages (inside the site) ---------- */
+function film(id){
+ const i=PROJETS.findIndex(x=>x.id===id),p=PROJETS[i];if(!p)return false;
+ const n=PROJETS[(i+1)%PROJETS.length];
+ $("#page").innerHTML=`
+ <header class="banner">${art(p.scenes[0][4])}<div class="w"><a class="back" href="#portfolio">← All productions</a><h1>${p.titre}</h1><p class="meta">${p.genre} · ${p.annee} · ${p.duree} · ${p.statut}</p></div></header>
+ <section><div class="w"><div class="top">${ph(p.poster,p.titre)}<div><p class="tag">${p.accroche}</p><h2 style="margin-top:20px">Synopsis</h2><p>${p.synopsis}</p></div></div></div></section>
+ <section style="padding-top:0"><div class="w"><h2>Production file</h2><div class="facts">${p.details.map(d=>`<div><b>${d[0]}</b>${d[1]}</div>`).join("")}</div></div></section>
+ <section style="padding-top:0"><div class="w"><h2>The characters</h2><div class="chars">${p.persos.map(c=>`<div><h3>${c[0]}</h3><em>${c[1]} · ${c[2]}</em><p>${c[3]}</p></div>`).join("")}</div></div></section>
+ <section style="padding-top:0"><div class="w"><h2>The scenes</h2>${p.scenes.map(s=>`<div class="scene">${ph(s[4],s[0])}<div><small>${s[1]}</small><h3>${s[0]}</h3><p>${s[2]}</p></div></div>`).join("")}</div></section>
+ <section style="padding-top:0"><div class="w"><h2>Production notes</h2><p class="notes">${p.notes}</p></div></section>
+ <section style="padding-top:0"><div class="w"><h2>From idea to screen</h2><div class="tl">${ETAPES.map(e=>`<div class="step"><div><h3>${e[0]}</h3><p>${e[1]}</p></div>${ph(e[2],e[0])}</div>`).join("")}</div>
+ <div class="contact"><a class="btn wa" target="_blank" rel="noopener" href="${WHATSAPP_LIEN}">Chat with us on WhatsApp</a><a class="btn alt" href="#join">Join our studio</a></div>
+ <a class="next" href="#film-${n.id}"><small>Next production</small><h3>${n.titre}</h3></a></div></section>`;
+ document.title=p.titre+" – "+NOM;return true;
+}
+function route(){
+ const h=decodeURIComponent(location.hash.slice(1)),m=h.match(/^film-(.+)$/);
+ if(m&&film(m[1])){$("#home").hidden=true;$("#page").hidden=false;scrollTo({top:0,behavior:"instant"});return}
+ document.title=NOM+" – Productions";$("#page").hidden=true;$("#home").hidden=false;
+ const el=h&&document.getElementById(h);el?el.scrollIntoView():scrollTo({top:0,behavior:"instant"});
+}
+addEventListener("hashchange",route);route();
+
+/* ---------- application form (sent by email) ---------- */
+const form=$("#form"),st=$("#status");
+form.onsubmit=async e=>{
+ e.preventDefault();const d=Object.fromEntries(new FormData(form));if(d._honey)return;
+ st.textContent="Sending…";
+ try{
+  const r=await fetch(`https://formsubmit.co/ajax/${EMAIL}`,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({...d,_subject:"New application – "+NOM,_template:"table"})});
+  if(!r.ok)throw 0;form.reset();st.textContent="Thank you! Your application has been sent.";
+ }catch(err){
+  st.textContent="Automatic sending failed. Opening your email app instead…";
+  const t=`New application – ${NOM}\n\nName: ${d.name}\nEmail: ${d.email}\nPhone: ${d.phone||"-"}\nLocation: ${d.city||"-"}\nRole: ${d.role}\nPortfolio: ${d.link||"-"}\n\nCover letter:\n${d.letter}`;
+  location.href=`mailto:${EMAIL}?subject=${encodeURIComponent("Application – "+NOM)}&body=${encodeURIComponent(t)}`;
+ }
+};
+
+/* ---------- pull to refresh (actualisation du site) ---------- */
+const ptr=document.createElement("div");ptr.id="ptr";ptr.innerHTML="<span>↻</span>";document.body.appendChild(ptr);
+let y0=0,d0=0,on=false;
+addEventListener("touchstart",e=>{y0=e.touches[0].clientY;d0=0;on=scrollY<=0},{passive:true});
+addEventListener("touchmove",e=>{if(!on)return;d0=e.touches[0].clientY-y0;if(d0>0){ptr.style.transition="none";ptr.style.opacity=Math.min(d0/90,1);ptr.style.transform=`translateY(${Math.min(d0/2.2,80)-40}px) rotate(${d0*3}deg)`}},{passive:true});
+addEventListener("touchend",()=>{
+ ptr.style.transition="";
+ if(on&&d0>110){
+  ptr.classList.add("spin");ptr.style.transform="translateY(40px)";ptr.style.opacity=1;
+  setTimeout(()=>{const u=new URL(location.href);u.searchParams.set("r",Date.now());location.replace(u.toString())},600); // recharge la dernière version du site
+ }else{ptr.style.transform="translateY(-60px)";ptr.style.opacity=0}
+ d0=0;on=false;
+});
+</script>
+</body></html>
