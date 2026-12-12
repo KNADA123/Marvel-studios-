@@ -89,24 +89,26 @@ let _i=0;
 function art(spec){
  const id=Number((spec.split("|")[2]||"0").trim());
  const images={
-  city:"https://fables.gg/vc-ap-1b2676/_next/image?q=75&url=https%3A%2F%2Fveafdjrwmpgivieqhdpf.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fworlds%2F1705695265708-SsrZVcfRsAAAAOZVhJZk1NACoAAAAIAAAAAAAAANJTkwAAAABJRU5ErkJggg%3D%3D&w=2048",
-  battle:"https://cdn.pixabay.com/photo/2016/02/09/06/02/spaceship-1188391_1280.jpg",
-  forest:"https://www.publicdomainpictures.net/pictures/750000/nahled/enchanted-forest-path-17663460102vF.jpg",
-  camera:"https://static.wixstatic.com/media/74f20f_b745a9c8d4f44b23833b241c32ca68ec~mv2.jpg/v1/fill/w_1480%2Ch_864%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/74f20f_b745a9c8d4f44b23833b241c32ca68ec~mv2.jpg",
-  desert:"https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/183f7f244595191.699b59c200576.png",
-  duel:"https://www.proficinema.com/upload/medialibrary/83e/83e6357338d49e01ec74a347f43f140c.jpg",
-  magic:"https://www.aceshowbiz.com/images/still/maleficent-picture08.jpg"
+  hero:"./hero.jpg",
+  action1:"./action1.jpg",
+  action2:"./action2.jpg",
+  action3:"./action3.jpg",
+  production:"./production.jpg",
+  production2:"./production%20(1).jpg",
+  production3:"./production%20(2).jpg",
+  production4:"./production%20(3).jpg"
  };
  const byId={
-  1:images.city,2:images.battle,3:images.camera,4:images.city,
-  5:images.forest,6:images.magic,7:images.forest,8:images.magic,
-  9:images.desert,10:images.battle,11:images.city,12:images.camera,
-  13:images.forest,14:images.magic,15:images.duel,16:images.forest,
-  21:images.camera,22:images.camera,23:images.forest,24:images.duel,
-  25:images.battle,26:images.camera,27:images.camera,28:images.city
+  0:images.hero,
+  1:images.action1,2:images.action2,3:images.action3,4:images.action1,
+  5:images.action2,6:images.action3,7:images.action2,8:images.action3,
+  9:images.action1,10:images.action2,11:images.action3,12:images.production,
+  13:images.production2,14:images.production3,15:images.action1,16:images.production4,
+  21:images.production,22:images.production2,23:images.production3,24:images.action3,
+  25:images.action2,26:images.production,27:images.production2,28:images.production4
  };
- const src=byId[id]||images.city;
- return `<img class="artwork" src="${src}" alt="Cinematic visual for ${id}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${images.city}'">`;
+ const src=byId[id]||images.hero;
+ return `<img class="artwork" src="${src}" alt="Cinematic visual for ${id}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='./hero.jpg'">`;
 }
 const ph=(spec,label)=>`<div class="ph">${art(spec)}<span>${label}</span></div>`;
 
