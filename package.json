@@ -1,0 +1,14 @@
+{
+  "name": "marvel-studios-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private application submission API for MARVEL Studios&Ent",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "nodemailer": "^6.10.1"
+  }
+}
