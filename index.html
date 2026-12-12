@@ -131,7 +131,7 @@ footer{padding:44px 0 90px;color:var(--steel);text-align:center;font-size:15px}f
 /* ╔══════════════════════════════════════════════════════════╗
    ║   PARTIES À REMPLACER (SEULEMENT CES LIGNES)             ║
    ╚══════════════════════════════════════════════════════════╝ */
-const NOM="MARVEL STUDIOS";                         // 1. Nom de l'agence
+const NOM="MARVEL Studios&Ent";                         // 1. Nom de l'agence
 const SLOGAN="NO LIMITS.NO FEAR . JUST ACTION";         // 2. Slogan
 const EMAIL="marvel.groupco.ent@gmail.com";                    // 3. E-mail qui reçoit les candidatures
 const WHATSAPP_LIEN="https://wa.me/message/XHMZXIFNNIZOE1";   // 4. Ton lien WhatsApp (contact direct seulement)
@@ -269,15 +269,49 @@ addEventListener("hashchange",route);route();
 /* ---------- application form (sent by email) ---------- */
 const form=$("#form"),st=$("#status");
 form.onsubmit=async e=>{
- e.preventDefault();const d=Object.fromEntries(new FormData(form));if(d._honey)return;
- st.textContent="Sending…";
+ e.preventDefault();
+ const d=Object.fromEntries(new FormData(form));
+ if(d._honey)return;
+ const submit=form.querySelector('button[type="submit"]');
+ const originalLabel=submit.textContent;
+ submit.disabled=true;submit.textContent="Sending…";
+ st.textContent="Sending your application. Please wait…";
+ const mailBody=`New application – ${NOM}
+
+Name: ${d.name}
+Email: ${d.email}
+Phone: ${d.phone||"-"}
+Location: ${d.city||"-"}
+Role: ${d.role}
+Portfolio: ${d.link||"-"}
+
+Cover letter:
+${d.letter}`;
+ const mailto=`mailto:${EMAIL}?subject=${encodeURIComponent("Application – "+NOM)}&body=${encodeURIComponent(mailBody)}`;
  try{
-  const r=await fetch(`https://formsubmit.co/ajax/${EMAIL}`,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({...d,_subject:"New application – "+NOM,_template:"table"})});
-  if(!r.ok)throw 0;form.reset();st.textContent="Thank you! Your application has been sent.";
+  const controller=new AbortController();
+  const timer=setTimeout(()=>controller.abort(),12000);
+  let r;
+  try{
+   r=await fetch(`https://formsubmit.co/ajax/${EMAIL}`,{
+    method:"POST",
+    headers:{"Content-Type":"application/json","Accept":"application/json"},
+    body:JSON.stringify({...d,_subject:"New application – "+NOM,_template:"table"}),
+    signal:controller.signal
+   });
+  }finally{clearTimeout(timer)}
+  const result=await r.json().catch(()=>({}));
+  if(!r.ok||result.success===false)throw new Error(result.message||"Submission not confirmed");
+  form.reset();
+  st.textContent="Application sent. Thank you!";
  }catch(err){
-  st.textContent="Automatic sending failed. Opening your email app instead…";
-  const t=`New application – ${NOM}\n\nName: ${d.name}\nEmail: ${d.email}\nPhone: ${d.phone||"-"}\nLocation: ${d.city||"-"}\nRole: ${d.role}\nPortfolio: ${d.link||"-"}\n\nCover letter:\n${d.letter}`;
-  location.href=`mailto:${EMAIL}?subject=${encodeURIComponent("Application – "+NOM)}&body=${encodeURIComponent(t)}`;
+  st.textContent="Automatic sending did not complete. Tap here to send the prepared application by email: ";
+  const a=document.createElement("a");
+  a.href=mailto;a.textContent="Open your email";a.style.color="var(--gold)";a.style.textDecoration="underline";
+  st.appendChild(a);
+  st.appendChild(document.createTextNode("  If this is your first FormSubmit submission, check "+EMAIL+" for its activation email."));
+ }finally{
+  submit.disabled=false;submit.textContent=originalLabel;
  }
 };
 
