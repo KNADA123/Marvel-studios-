@@ -291,26 +291,26 @@ ${d.letter}`;
  const mailto=`mailto:${EMAIL}?subject=${encodeURIComponent("Application – "+NOM)}&body=${encodeURIComponent(mailBody)}`;
  try{
   const controller=new AbortController();
-  const timer=setTimeout(()=>controller.abort(),12000);
+  const timer=setTimeout(()=>controller.abort(),60000);
   let r;
   try{
-   r=await fetch(`https://formsubmit.co/ajax/${EMAIL}`,{
+   r=await fetch("https://marvel-studios-applications-api.onrender.com/api/applications",{
     method:"POST",
     headers:{"Content-Type":"application/json","Accept":"application/json"},
-    body:JSON.stringify({...d,_subject:"New application – "+NOM,_template:"table"}),
+    body:JSON.stringify(d),
     signal:controller.signal
    });
   }finally{clearTimeout(timer)}
   const result=await r.json().catch(()=>({}));
-  if(!r.ok||result.success===false||result.success==="false")throw new Error(result.message||"Submission not confirmed");
+  if(!r.ok||result.ok!==true)throw new Error(result.error||"Submission not confirmed");
   form.reset();
   st.textContent="Application sent. Thank you!";
  }catch(err){
-  st.textContent="Automatic sending did not complete. Tap here to send the prepared application by email: ";
+  st.textContent="Automatic sending failed. You can still send your application by email: ";
   const a=document.createElement("a");
   a.href=mailto;a.textContent="Open your email";a.style.color="var(--gold)";a.style.textDecoration="underline";
   st.appendChild(a);
-  st.appendChild(document.createTextNode("  If this is your first FormSubmit submission, check "+EMAIL+" for its activation email."));
+  st.appendChild(document.createTextNode("  Details: "+(err.name==="AbortError"?"The server took too long to respond.":err.message)));
  }finally{
   submit.disabled=false;submit.textContent=originalLabel;
  }
