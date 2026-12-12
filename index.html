@@ -22,7 +22,7 @@ h1,h2,h3,.logo,.eyebrow,.btn,.filters button{font-family:'Barlow Condensed',Impa
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 </style></head>
 <body>
-<nav><a class="logo" href="#top" id="navLogo"></a><a class="btn" href="#join">Join us</a></nav>
+<nav><a class="logo" href="#top" id="navLogo"></a><a class="btn" href="https://wa.me/message/XHMZXIFNNIZOE1" target="_blank" rel="noopener">Contact us</a></nav>
 <header class="hero" id="top"><div class="w"><h1 id="hName"></h1><p class="slogan" id="hSlogan"></p><a class="btn" href="#portfolio">See our productions</a></div></header>
 <section><div class="w"><h2>Who we are</h2><p id="about"></p></div></section>
 <section id="portfolio"><div class="w"><h2>Our productions</h2><div class="filters" id="filters"></div><div class="grid" id="grid"></div></div></section>
@@ -118,7 +118,7 @@ $("#svc").innerHTML=SERVICES.map(s=>`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`)
 $("#soc").innerHTML=[["Instagram",INSTAGRAM],["YouTube",YOUTUBE],["TikTok",TIKTOK]].filter(r=>r[1]).map(r=>`<a href="${r[1]}" target="_blank" rel="noopener">${r[0]}</a>`).join("");
 if(TELEPHONE)$("#tel").innerHTML=`<a href="tel:${TELEPHONE.replace(/[^+\d]/g,"")}">${TELEPHONE}</a>`;
 $("#mail").href=`mailto:${EMAIL}?subject=${encodeURIComponent("Application – "+NOM)}&body=${encodeURIComponent("Hello,\n\nI would like to apply.\nName:\nRole:\nPortfolio link:\n\nThank you.")}`;
-const wa=t=>/^https?:\\/\\//i.test(WHATSAPP)?WHATSAPP:`https://wa.me/${WHATSAPP.replace(/\\D/g,"")}?text=${encodeURIComponent(t)}`;
+const wa=t=>WHATSAPP;
 $("#wa").href=wa("Hello "+NOM+", I am contacting you from your website.");
 
 const genres=["All",...new Set(PROJETS.map(p=>p.genre))];
