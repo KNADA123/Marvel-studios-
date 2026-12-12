@@ -132,7 +132,7 @@ footer{padding:44px 0 90px;color:var(--steel);text-align:center;font-size:15px}f
    ║   PARTIES À REMPLACER (SEULEMENT CES LIGNES)             ║
    ╚══════════════════════════════════════════════════════════╝ */
 const NOM="MARVEL STUDIOS";                         // 1. Nom de l'agence
-const SLOGAN="NO LIMITS.NO FEAR.JUST ACTION";         // 2. Slogan
+const SLOGAN="NO LIMITS.NO FEAR . JUST ACTION";         // 2. Slogan
 const EMAIL="marvel.groupco.ent@gmail.com";                    // 3. E-mail qui reçoit les candidatures
 const WHATSAPP_LIEN="https://wa.me/message/XHMZXIFNNIZOE1";   // 4. Ton lien WhatsApp (contact direct seulement)
 const TIKTOK="https://www.tiktok.com/@marvel_studio56";    // 5. Ton lien TikTok
@@ -191,7 +191,6 @@ const PROJETS=[
 /* ---------- engine ---------- */
 const $=s=>document.querySelector(s);
 const PAL={feu:["#12060c","#8a1020","#ff9a2e"],glace:["#050f26","#1c4f98","#7fd6ff"],or:["#24140a","#b8681a","#ffd978"],foret:["#03120d","#0f6048","#a6ffb8"],nuit:["#0d0618","#4f1f86","#d29bff"],gris:["#0a0b10","#3d4354","#b9c4d6"]};
-let _i=0;
 function art(spec){
  const id=Number((spec.split("|")[2]||"0").trim());
  const images={
@@ -204,24 +203,30 @@ function art(spec){
   production3:"./production%20(2).jpg",
   production4:"./production%20(3).jpg"
  };
+ // Les quatre affiches principales utilisent chacune une photo dédiée.
  const byId={
-  2:images.action1,3:images.action2,4:images.action3,5:images.hero,
+  1:images.action1,
+  2:images.action2,3:images.action3,4:images.production1,
+  5:images.production1,
   6:images.production2,7:images.production3,8:images.production4,
+  9:images.production2,
   10:images.action1,11:images.action2,12:images.action3,
-  13:images.production1,14:images.production2,15:images.production3,
-  16:images.production4,17:images.action1,18:images.production2,
-  19:images.action3,20:images.production3,21:images.production1,
-  23:images.production2,24:images.action2
+  13:images.production3,
+  14:images.production4,15:images.action1,16:images.action2,
+  17:images.action3,18:images.production1,19:images.production2,
+  20:images.production3,21:images.production4,22:images.action1,
+  23:images.action2,24:images.action3,25:images.production1,
+  26:images.production2,27:images.production3,28:images.production4
  };
- const src=byId[id]||images.hero;
- const alt=id===5?"MARVEL Studios cinematic hero image":"MARVEL Studios production still";
- return `<img class="artwork" src="${src}" alt="${alt}" loading="${id===5?"eager":"lazy"}" decoding="async" onerror="this.onerror=null;this.src='./hero.jpg'">`;
+ const src=id===0?images.hero:(byId[id]||images.hero);
+ const alt=id===0?"MARVEL Studios & Entertainment — cinematic hero":"MARVEL Studios & Entertainment production photograph";
+ return `<img class="artwork" src="${src}" alt="${alt}" loading="${id===0?"eager":"lazy"}" decoding="async" onerror="this.onerror=null;this.src='./hero.jpg'">`;
 }
 const ph=(spec,label)=>`<div class="ph">${art(spec)}<span>${label}</span></div>`;
 
 /* ---------- page content ---------- */
 document.title=NOM+" – Productions";
-$("#top").insertAdjacentHTML("afterbegin",art("feu|stars,glow,ships,city,fire,hero|5"));
+$("#top").insertAdjacentHTML("afterbegin",art("feu|stars,glow,ships,city,fire,hero|0"));
 $("#navLogo").textContent=$("#hName").textContent=$("#fName").textContent=NOM;
 $("#hSlogan").textContent=SLOGAN;$("#about-t").textContent=APROPOS;$("#yr").textContent=new Date().getFullYear();
 $("#svc").innerHTML=SERVICES.map(s=>`<div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("");
