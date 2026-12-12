@@ -93,6 +93,7 @@ const WHATSAPP="https://wa.me/message/XHMZXIFNNIZOE1";   //
 const INSTAGRAM="https://instagram.com/";
 const YOUTUBE="https://youtube.com/";
 const TIKTOK="https://tiktok.com/";
+const TELEPHONE="";
 /* ============ FIN : NE RIEN CHANGER EN DESSOUS ============ */
 
 const SERVICES=[["Film production","From script to release, we produce action and sci-fi feature films."],["Animation","Animated series and short films in 2D and 3D."],["Visual effects","Explosions, creatures, digital sets and spectacular chase scenes."],["Ads and music videos","Trailers, commercials and cinematic music videos."]];
@@ -139,17 +140,22 @@ const PAL={feu:["#12060c","#8a1020","#ff9a2e"],glace:["#050f26","#1c4f98","#7fd6
 let _i=0;
 function art(spec){
  const tokens=(spec.split("|")[1]||"").split(",");
+ const id=Number((spec.split("|")[2]||"0").trim());
  const photos={
-  city:"https://images.unsplash.com/photo-1650752792851-842852aba08a?auto=format&fit=crop&w=1800&q=82",
-  forest:"https://images.unsplash.com/photo-1758781102552-b6ed66cbafe3?auto=format&fit=crop&w=1400&q=82",
-  camera:"https://images.unsplash.com/photo-1739296385343-ff091bca6203?auto=format&fit=crop&w=1400&q=82",
-  forestLight:"https://images.unsplash.com/photo-1769006352025-1a429e69398f?auto=format&fit=crop&w=1400&q=82"
+  city:"https://fables.gg/vc-ap-1b2676/_next/image?q=75&url=https%3A%2F%2Fveafdjrwmpgivieqhdpf.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fworlds%2F1705695265708-SsrZVcfRsAAAAOZVhJZk1NACoAAAAIAAAAAAAAANJTkwAAAABJRU5ErkJggg%3D%3D&w=2048",
+  neon:"https://user0514.cdnw.net/shared/img/thumb/reai_2567E003_TP_V.jpg",
+  action:"https://blogs.panasonic.com.au/business/media/2020/01/angel-has-fallen-featured-img.jpg",
+  forest:"https://images.splitshire.com/full/The-Magical-Forest-with-Glowing-Trees-and-Lanterns_1jNvI.png",
+  fantasy:"https://booksis.ru/images/large/fantasy-magic-forest.webp",
+  camera:"https://relianceacademylucknow.com/assets/img/courses/Behind-the-scenes-of-a-film-set.webp"
  };
  let src=photos.city;
- if(tokens.some(k=>["trees","ruines","islands"].includes(k))) src=photos.forest;
- else if(tokens.some(k=>["corridor","core","beam"].includes(k))) src=photos.camera;
- else if(tokens.some(k=>["mist","giant"].includes(k))) src=photos.forestLight;
- return `<img class="artwork" src="${src}" alt="" loading="lazy" decoding="async">`;
+ if(tokens.some(k=>["trees","ruines","islands","mist","giant"].includes(k))) src=(id%2?photos.forest:photos.fantasy);
+ else if(tokens.some(k=>["corridor","core","beam","drones","moons","dunes"].includes(k))) src=(id%2?photos.neon:photos.city);
+ else if(tokens.some(k=>["fire","bridge","ships","hero","duo","trio"].includes(k))) src=(id%2?photos.action:photos.neon);
+ else if(tokens.some(k=>["particles","stars"].includes(k))) src=(id%2?photos.neon:photos.city);
+ else src=photos.camera;
+ return `<img class="artwork" src="${src}" alt="Cinematic production visual" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${photos.city}'">`;
 }
 const ph=(spec,label)=>`<div class="ph">${art(spec)}<span>${label}</span></div>`;
 
